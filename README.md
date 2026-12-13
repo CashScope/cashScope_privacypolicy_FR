@@ -1,1 +1,0 @@
-# cashScope_privacypolicy_FR
